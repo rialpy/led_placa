@@ -1,0 +1,10 @@
+Validation: 2026-10-08
+Revision CC-01
+PASS: native KiCad 7.0.11 schematic load, PDF export and XML netlist export.
+PASS: all 26 functional nets match independently enumerated expected pin sets.
+PASS: remaining isolated nets are only intentionally unused Arduino pins.
+PASS: all assigned footprint files exist.
+PASS: PDF visually reviewed.
+Custom SRN6045 footprint follows manufacturer recommended 2 x 6 mm lands with 2.3 mm gap; mechanical fit not physically tested.
+NOT performed: full KiCad ERC (installed CLI does not expose it), PCB layout/DRC, transient simulation, thermal or physical bench validation.
+Before fabrication: open in KiCad, run ERC, review footprint pin mappings and land patterns against current manufacturer drawings, complete PCB and run DRC.
