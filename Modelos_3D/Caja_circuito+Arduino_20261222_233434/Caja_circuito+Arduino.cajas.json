@@ -1,0 +1,183 @@
+{
+  "format": "cajas-circuitos",
+  "version": 1,
+  "config": {
+    "name": "Caja_circuito+Arduino",
+    "step_path": "C:\\Users\\tupin\\Documents\\led_placa\\compacto.step",
+    "up_axis": "Z",
+    "rotation": 0.0,
+    "board_fit": "total",
+    "board_x": 70.0,
+    "board_y": 70.0,
+    "board_z": 11.400000000000265,
+    "pcb_offset": 1.805,
+    "margin": 0.2,
+    "bottom_gap": 1.0,
+    "top_gap": 1.0,
+    "wall": 3.0,
+    "floor": 2.4,
+    "lid": 2.4,
+    "radius": 4.0,
+    "board_rest": "esquinas",
+    "rest_width": 2.0,
+    "hold_down": true,
+    "lid_depth": 8.5,
+    "split_height": 0.0,
+    "closure": "imanes",
+    "tongue_height": 1.8,
+    "clearance": 0.15,
+    "rib_interference": 0.02,
+    "magnet_diameter": 4.0,
+    "magnet_height": 2.0,
+    "magnet_clearance": 0.15,
+    "screw_size": "M3",
+    "screw_length": 10.0,
+    "screw_head": "cilindrica",
+    "screw_hole": 0.0,
+    "insert_depth": 0.0,
+    "anchor_place": "pared",
+    "supports": [],
+    "ports": [
+      {
+        "side": "fondo",
+        "u": -55.28,
+        "v": 12.4,
+        "width": 10.01,
+        "height": 12.01,
+        "shape": "redondeada",
+        "radius": 0.5,
+        "to_seam": false
+      },
+      {
+        "side": "tapa",
+        "u": 56.59,
+        "v": -28.4,
+        "width": 6.75,
+        "height": 8.41,
+        "shape": "redondeada",
+        "radius": 0.5,
+        "to_seam": false
+      },
+      {
+        "side": "tapa",
+        "u": 56.59,
+        "v": -17.01,
+        "width": 6.75,
+        "height": 8.4,
+        "shape": "redondeada",
+        "radius": 0.5,
+        "to_seam": false
+      },
+      {
+        "side": "tapa",
+        "u": 56.59,
+        "v": -5.58,
+        "width": 6.75,
+        "height": 8.4,
+        "shape": "redondeada",
+        "radius": 0.5,
+        "to_seam": false
+      },
+      {
+        "side": "tapa",
+        "u": 56.59,
+        "v": 5.85,
+        "width": 6.75,
+        "height": 8.4,
+        "shape": "redondeada",
+        "radius": 0.5,
+        "to_seam": false
+      },
+      {
+        "side": "tapa",
+        "u": 56.59,
+        "v": 17.32,
+        "width": 6.75,
+        "height": 8.4,
+        "shape": "redondeada",
+        "radius": 0.5,
+        "to_seam": false
+      },
+      {
+        "side": "tapa",
+        "u": 56.59,
+        "v": 28.75,
+        "width": 6.75,
+        "height": 8.41,
+        "shape": "redondeada",
+        "radius": 0.5,
+        "to_seam": false
+      },
+      {
+        "side": "frente",
+        "u": 0.0,
+        "v": 10.0,
+        "width": 5.5,
+        "height": 5.5,
+        "shape": "circular",
+        "radius": 1.0,
+        "to_seam": true
+      },
+      {
+        "side": "fondo",
+        "u": -26.0,
+        "v": 12.4,
+        "width": 15.0,
+        "height": 12.01,
+        "shape": "redondeada",
+        "radius": 0.5,
+        "to_seam": false
+      }
+    ],
+    "vents": [
+      {
+        "side": "tapa",
+        "u": 20.0,
+        "v": 0.0,
+        "width": 60.0,
+        "height": 60.0,
+        "pattern": "hexagonos",
+        "size": 4.0,
+        "web": 1.2,
+        "fan": 40.0
+      },
+      {
+        "side": "piso",
+        "u": 30.0,
+        "v": 0.0,
+        "width": 65.0,
+        "height": 65.0,
+        "pattern": "hexagonos",
+        "size": 4.0,
+        "web": 1.2,
+        "fan": 40.0
+      }
+    ],
+    "boards": [
+      {
+        "name": "Arduino_UNO_R4_WiFi",
+        "step_path": "C:\\Users\\tupin\\Documents\\cajas-circuitos\\step_circuitos_pruebas\\modulos\\microcontroladores\\Arduino_UNO_R4_WiFi.step",
+        "up_axis": "Z",
+        "rotation": 270.0,
+        "board_fit": "pcb",
+        "board_x": 53.34000000000002,
+        "board_y": 68.58000000000001,
+        "board_z": 14.499999840453361,
+        "x": -66.0,
+        "y": 0.0,
+        "z": 0.0,
+        "mount": "interior",
+        "opening": "ninguna",
+        "open_w": 0.0,
+        "open_h": 0.0,
+        "open_u": 0.0,
+        "open_v": 0.0,
+        "guides": true
+      }
+    ],
+    "board_gap": 3.0,
+    "view": "explosionada",
+    "export_stl": true,
+    "export_step": false
+  }
+}
